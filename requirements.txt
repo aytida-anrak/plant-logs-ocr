@@ -1,0 +1,24 @@
+# Web Framework & UI
+streamlit
+stqdm
+tqdm
+
+# Data Processing & Validation
+pandas
+pydantic
+openpyxl
+
+# Image Processing
+Pillow
+matplotlib
+
+# AI & Modeling
+huggingface_hub
+transformers
+bitsandbytes>=0.46.1
+outlines
+torch
+torchvision
+
+# Deployment / Tunneling
+pyngrok
