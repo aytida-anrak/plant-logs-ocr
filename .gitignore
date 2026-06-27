@@ -1,0 +1,32 @@
+# .gitignore
+
+# # Byte-compiled / optimized / DLL files
+# __pycache__/
+# *.py[cod]
+# *$py.class
+
+# # Virtual Environments
+# .env
+# .venv/
+# env/
+# venv/
+
+# # Streamlit specific
+# .streamlit/secrets.toml
+
+# # Project Specific Data & Logs (Crucial!)
+# # Do not upload the real company plant logs to GitHub
+# *.xlsx
+# *.xls
+# *.jpg
+# *.jpeg
+# *.png
+
+# # Exclude the debug logs we made in Kaggle
+# streamlit_logs.txt
+# nohup.out
+
+# # IDEs and OS files
+# .vscode/
+# .idea/
+# .DS_Store
